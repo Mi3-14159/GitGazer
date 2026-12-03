@@ -7,14 +7,14 @@ settings:
 catalogs:
   default:
     '@aws-lambda-powertools/jmespath':
-      specifier: ^2.36.0
-      version: 2.36.0
+      specifier: ^2.37.0
+      version: 2.37.0
     '@aws-lambda-powertools/logger':
-      specifier: ^2.36.0
-      version: 2.36.0
+      specifier: ^2.37.0
+      version: 2.37.0
     '@aws-lambda-powertools/metrics':
-      specifier: ^2.36.0
-      version: 2.36.0
+      specifier: ^2.37.0
+      version: 2.37.0
     '@aws-sdk/client-apigatewaymanagementapi':
       specifier: ^3.1175.0
       version: 3.1175.0
@@ -79,8 +79,8 @@ catalogs:
       specifier: 2.1.11
       version: 2.1.11
     '@lucide/vue':
-      specifier: ^1.77.0
-      version: 1.77.0
+      specifier: ^1.78.0
+      version: 1.78.0
     '@mdx-js/react':
       specifier: ^3.0.0
       version: 3.1.1
@@ -366,7 +366,7 @@ importers:
     devDependencies:
       '@aws-lambda-powertools/metrics':
         specifier: 'catalog:'
-        version: 2.36.0
+        version: 2.37.0
       '@aws-sdk/client-s3':
         specifier: 'catalog:'
         version: 3.1175.0
@@ -505,7 +505,7 @@ importers:
     dependencies:
       '@lucide/vue':
         specifier: 'catalog:'
-        version: 1.77.0(vue@3.5.46(typescript@6.0.3))
+        version: 1.78.0(vue@3.5.46(typescript@6.0.3))
       '@tailwindcss/vite':
         specifier: 'catalog:'
         version: 4.3.5(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.50.0)(yaml@2.9.0))
@@ -575,10 +575,10 @@ importers:
     dependencies:
       '@aws-lambda-powertools/jmespath':
         specifier: 'catalog:'
-        version: 2.36.0
+        version: 2.37.0
       '@aws-lambda-powertools/logger':
         specifier: 'catalog:'
-        version: 2.36.0(@aws-lambda-powertools/jmespath@2.36.0)
+        version: 2.37.0(@aws-lambda-powertools/jmespath@2.37.0)
       '@aws-sdk/client-kms':
         specifier: 'catalog:'
         version: 3.1175.0
@@ -798,16 +798,16 @@ packages:
   '@antfu/install-pkg@1.1.0':
     resolution: {integrity: sha512-MGQsmw10ZyI+EJo45CdSER4zEb+p31LpDAFp2Z3gkSd1yqVZGi0Ebx++YTEMonJy4oChEMLsxZ64j8FH6sSqtQ==}
 
-  '@aws-lambda-powertools/commons@2.36.0':
-    resolution: {integrity: sha512-rYkMu22qpi9wVWCcj51qMj2eKIFyxzpG5Rsasckjq6MPNzafLk/0G/VhFUY536gjWsgwVKZDuM3jMOsdVJFChw==}
+  '@aws-lambda-powertools/commons@2.37.0':
+    resolution: {integrity: sha512-YT+yg8u8EMU5szM0howYP7j3r/fIzDjuf8A8NWu8IK3rCHin+7q4A2b1vqkKQJRnQHFm6deSYVtf403eCIEFDg==}
 
-  '@aws-lambda-powertools/jmespath@2.36.0':
-    resolution: {integrity: sha512-Zs0gZDamR59Yf5Hf2B3p5QPXeR8/Z7yjSHkU8C3Oc3xpISJIltZCZZ9VLNCzn6EQWegPPnIR/m7oDS+8hmRzsQ==}
+  '@aws-lambda-powertools/jmespath@2.37.0':
+    resolution: {integrity: sha512-svqTeSLMt6qyWdTPPO/SMcZSx0j3o91vYQ3eHJLcHAthgSLZ5Ih1GgWcwNPPuiAzrQ0UxVNMAufVO4w2Nw/LJg==}
 
-  '@aws-lambda-powertools/logger@2.36.0':
-    resolution: {integrity: sha512-NQrZd6bJNw2CL7DlwU7ta6ktxGIbvyga8znuHRlIAAqRjkpC8pYtfXkYDUEQZGqhTeVS6+tU3YxszHuOB/1nkg==}
+  '@aws-lambda-powertools/logger@2.37.0':
+    resolution: {integrity: sha512-1Z+1AhvBlW5qIDcCwv4YjWXe/vRWge+ARxpawqgRdTbsyST4eClR8EridibjV/yC38VtsEMnZkZLuYkf8JD5/w==}
     peerDependencies:
-      '@aws-lambda-powertools/jmespath': 2.36.0
+      '@aws-lambda-powertools/jmespath': 2.37.0
       '@middy/core': 4.x || 5.x || 6.x || 7.x
     peerDependenciesMeta:
       '@aws-lambda-powertools/jmespath':
@@ -815,8 +815,8 @@ packages:
       '@middy/core':
         optional: true
 
-  '@aws-lambda-powertools/metrics@2.36.0':
-    resolution: {integrity: sha512-Y2+c406USCVjJPmJ6zOiZjbqdJUp683yPWVqbQoNCNVSBq5WzhpUpJ9puUY6tokwY1wC79K4xitpU/85yMqJqw==}
+  '@aws-lambda-powertools/metrics@2.37.0':
+    resolution: {integrity: sha512-noz4dKbvJXIGTfpa4CiB5SwG0NU7u9C7rJHHVveZqDXhLUTok3p3EvJRxiuY4aYO3RaXICmwRRydHUmjFQW9vQ==}
     peerDependencies:
       '@middy/core': 4.x || 5.x || 6.x || 7.x
     peerDependenciesMeta:
@@ -2564,8 +2564,8 @@ packages:
   '@leichtgewicht/ip-codec@2.0.5':
     resolution: {integrity: sha512-Vo+PSpZG2/fmgmiNzYK9qWRh8h/CHrwD0mo1h1DzL4yzHNSfWYujGTYsWGreD000gcgmZ7K4Ys6Tx9TxtsKdDw==}
 
-  '@lucide/vue@1.77.0':
-    resolution: {integrity: sha512-B+okr/d8qC2imLzNPJ5tW8Nf7uKC19DgiOafxU0bOMfLnkd5Tkss4GW640+s5FierTJjgl99LpuO40u+yni0qQ==}
+  '@lucide/vue@1.78.0':
+    resolution: {integrity: sha512-yIh9Fv8cuPRuUmo6fTBlhWfUdl8v9IEnV9Fge29d79WEpbWOMu5XfcwAveLfjFe47HfAfNcJF10sXAzwaZfWRg==}
     peerDependencies:
       vue: '>=3.0.1'
 
@@ -9634,23 +9634,23 @@ snapshots:
       package-manager-detector: 1.8.0
       tinyexec: 1.3.1
 
-  '@aws-lambda-powertools/commons@2.36.0':
+  '@aws-lambda-powertools/commons@2.37.0':
     dependencies:
       '@aws/lambda-invoke-store': 0.3.0
 
-  '@aws-lambda-powertools/jmespath@2.36.0':
+  '@aws-lambda-powertools/jmespath@2.37.0':
     dependencies:
-      '@aws-lambda-powertools/commons': 2.36.0
+      '@aws-lambda-powertools/commons': 2.37.0
 
-  '@aws-lambda-powertools/logger@2.36.0(@aws-lambda-powertools/jmespath@2.36.0)':
+  '@aws-lambda-powertools/logger@2.37.0(@aws-lambda-powertools/jmespath@2.37.0)':
     dependencies:
-      '@aws-lambda-powertools/commons': 2.36.0
+      '@aws-lambda-powertools/commons': 2.37.0
     optionalDependencies:
-      '@aws-lambda-powertools/jmespath': 2.36.0
+      '@aws-lambda-powertools/jmespath': 2.37.0
 
-  '@aws-lambda-powertools/metrics@2.36.0':
+  '@aws-lambda-powertools/metrics@2.37.0':
     dependencies:
-      '@aws-lambda-powertools/commons': 2.36.0
+      '@aws-lambda-powertools/commons': 2.37.0
 
   '@aws-sdk/checksums@3.1002.6':
     dependencies:
@@ -12526,7 +12526,7 @@ snapshots:
 
   '@leichtgewicht/ip-codec@2.0.5': {}
 
-  '@lucide/vue@1.77.0(vue@3.5.46(typescript@6.0.3))':
+  '@lucide/vue@1.78.0(vue@3.5.46(typescript@6.0.3))':
     dependencies:
       vue: 3.5.46(typescript@6.0.3)
 
