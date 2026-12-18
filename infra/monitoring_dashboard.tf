@@ -86,7 +86,7 @@ locals {
         view   = "timeSeries"
         query  = <<-EOT
           SOURCE '${aws_cloudwatch_log_group.api_web.name}'
-          | filter message like /Creating new integration with label/
+          | filter message like /^Successfully created integration/
           | stats count(*) as created by bin(1h)
         EOT
       }
@@ -139,8 +139,8 @@ locals {
         view   = "timeSeries"
         query  = <<-EOT
           SOURCE '${aws_cloudwatch_log_group.worker.name}'
-          | filter message like /Inserting event for integration/
-          | parse message "Inserting event for integration *, event type *" as integrationId, eventType
+          | filter message like /^Inserted .+ event for integration /
+          | parse message /^Inserted .+ event for integration (?<integrationId>[0-9a-f-]+)/
           | stats count(*) as events by bin(1h), integrationId
         EOT
       }
